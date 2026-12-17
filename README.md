@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Yanuar Rizky Putra Purnama</h1>
 <h3 align="center">A passionate junior fullstack-developer from Indonesia</h3>
 
-- 🔭 I’m currently working on [flashcards](https://github.com/Vespucinno/simple-flashcards)
+- 🔭 I’m currently working on [atur](https://github.com/Vespucinno/simple-flashcards)
 
 - 🌱 I’m currently learning **Machine Learning, using tensorflow, numpy, and IoT Development**
 
@@ -9,7 +9,7 @@
 
 - Lastly, i've finished working on [Skynet (Mock Promotion Website))](https://github.com/Vespucinno/skynet-solusindo)
 
-- 💬 My confidence **NextJS, Supabase, Prisma**
+- 💬 My confidence **NextJS, Supabase, Prisma, Tailwind**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
