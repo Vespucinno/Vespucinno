@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Yanuar Rizky Putra Purnama</h1>
 <h3 align="center">A passionate junior fullstack-developer from Indonesia</h3>
 
-- 🔭 I’m currently working on [atur](https://github.com/Vespucinno/simple-flashcards)
+- 🔭 I’m currently working on [atur](https://github.com/Vespucinno/atur)
 
 - 🌱 I’m currently learning **Machine Learning, using tensorflow, numpy, and IoT Development**
 
